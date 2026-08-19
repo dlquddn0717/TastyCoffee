@@ -1,0 +1,448 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --ink: #2c2926;
+    --muted: #837a70;
+    --coffee: #9b5c3d;
+    --coffee-deep: #633d2e;
+    --cream: #f7f1e9;
+    --paper: #fffdf9;
+    --line: #e8ddd1;
+    --shadow: 0 20px 55px rgba(76, 48, 32, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background: var(--cream);
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 32px 20px;
+    color: var(--ink);
+    background:
+        radial-gradient(circle at 10% 8%, rgba(215, 164, 119, 0.22), transparent 28%),
+        radial-gradient(circle at 92% 92%, rgba(184, 128, 88, 0.14), transparent 25%),
+        var(--cream);
+    font-family: 'DM Sans', 'Noto Sans KR', sans-serif;
+    line-height: 1.7;
+}
+
+.container,
+.main,
+body > center {
+    display: block;
+    width: min(100%, 920px);
+    margin: 0 auto;
+    padding: clamp(28px, 5vw, 62px) clamp(20px, 6vw, 76px);
+    overflow: hidden;
+    text-align: center;
+    background: rgba(255, 253, 249, 0.94);
+    border: 1px solid rgba(155, 92, 61, 0.12);
+    box-shadow: var(--shadow);
+}
+
+h1,
+h2,
+h3 {
+    margin: 0;
+    color: var(--coffee-deep);
+    font-family: 'Playfair Display', Georgia, serif;
+    line-height: 1.2;
+}
+
+.container h1,
+.main > h1,
+body > center > h1 {
+    margin-bottom: 28px;
+    font-size: clamp(2.5rem, 7vw, 4.8rem);
+    letter-spacing: 0.02em;
+}
+
+.main > h1,
+body > center > h1 {
+    font-size: clamp(2.2rem, 6vw, 4rem);
+}
+
+nav,
+body > center > a,
+.main > a {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.site-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    margin-bottom: 22px;
+}
+
+.brand-mark {
+    position: absolute;
+    left: 0;
+    display: none;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    color: var(--paper);
+    font-size: 1.35rem;
+    background: var(--coffee-deep);
+    border-radius: 50%;
+    box-shadow: 0 8px 18px rgba(99, 61, 46, 0.2);
+}
+
+.brand-name {
+    color: var(--coffee-deep);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.menu-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.menu-button {
+    position: absolute;
+    right: 0;
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.menu-button span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    margin: 5px auto;
+    background: var(--coffee-deep);
+    border-radius: 999px;
+    transition: transform 180ms ease, opacity 180ms ease;
+}
+
+.page-title {
+    display: block;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 4px;
+}
+
+nav a,
+body > center > a,
+.main > a {
+    display: inline-block;
+    padding: 7px 13px;
+    color: var(--muted);
+    border: 0;
+    transition: color 180ms ease, transform 180ms ease;
+}
+
+nav a:first-child,
+body > center > a:first-of-type,
+.main > a:first-of-type {
+    color: var(--coffee);
+}
+
+nav a:hover,
+body > center > a:hover,
+.main > a:hover {
+    color: var(--coffee-deep);
+    transform: translateY(-2px);
+}
+
+a {
+    color: var(--coffee);
+    text-decoration: none;
+}
+
+hr {
+    width: min(100%, 620px);
+    height: 1px;
+    margin: 28px auto;
+    border: 0;
+    background: linear-gradient(90deg, transparent, var(--coffee), transparent);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 2px;
+}
+
+.container img {
+    width: min(100%, 620px);
+    border-radius: 18px;
+    box-shadow: 0 14px 32px rgba(76, 48, 32, 0.14);
+}
+
+.container .company_info,
+.main > p,
+body > center {
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
+body > center > div,
+body > center > table,
+body > center > iframe,
+.main > fieldset {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+iframe {
+    display: block;
+    max-width: 100%;
+    border: 0;
+    box-shadow: 0 12px 28px rgba(76, 48, 32, 0.12);
+}
+
+body > center > div {
+    padding: 24px 0;
+}
+
+body > center > div h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+body > center > div h3 {
+    margin: 12px 0 24px;
+    color: var(--muted);
+    font-family: 'DM Sans', 'Noto Sans KR', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+ul,
+ol {
+    width: min(100%, 390px);
+    margin: 0 auto 28px;
+    padding: 20px 32px 20px 48px;
+    text-align: left;
+    color: var(--muted);
+    background: #fbf7f1;
+    border: 1px solid var(--line);
+}
+
+li + li {
+    margin-top: 7px;
+}
+
+body > center > h2 {
+    margin-top: 22px;
+    font-size: 1.55rem;
+}
+
+table {
+    width: min(100%, 680px);
+    border-collapse: collapse;
+    overflow: hidden;
+    color: var(--muted);
+    background: var(--paper);
+    border: 1px solid var(--line);
+}
+
+th,
+td {
+    padding: 13px 12px;
+    border-bottom: 1px solid var(--line);
+}
+
+th {
+    color: var(--paper);
+    background: var(--coffee-deep);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+}
+
+td {
+    text-align: center;
+}
+
+tr:last-child td {
+    border-bottom: 0;
+}
+
+fieldset {
+    width: min(100%, 680px);
+    padding: 24px;
+    text-align: left;
+    border: 1px solid var(--line);
+    background: #fbf7f1;
+}
+
+legend {
+    padding: 0 10px;
+    color: var(--coffee-deep);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.25rem;
+}
+
+form table {
+    width: 100%;
+    border: 0;
+    background: transparent;
+}
+
+form td {
+    text-align: left;
+    border: 0;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    color: var(--ink);
+    font: inherit;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 2px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    padding: 10px 22px;
+    color: var(--paper);
+    font: inherit;
+    font-weight: 600;
+    background: var(--coffee);
+    border: 0;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--coffee-deep);
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .container,
+    .main,
+    body > center {
+        padding: 32px 18px;
+    }
+
+    .site-header {
+        justify-content: center;
+        margin-bottom: 26px;
+    }
+
+    .brand-mark {
+        left: 0;
+        display: grid;
+    }
+
+    .brand-name {
+        font-size: 1.08rem;
+    }
+
+    .menu-button {
+        display: block;
+        z-index: 3;
+        background: transparent;
+    }
+
+    .site-nav {
+        position: absolute;
+        top: calc(100% + 12px);
+        right: 0;
+        left: 0;
+        z-index: 2;
+        display: grid;
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 16px;
+        text-align: center;
+        background: var(--paper);
+        border: 1px solid transparent;
+        box-shadow: 0 14px 28px rgba(76, 48, 32, 0.1);
+        opacity: 0;
+        transform: translateY(-8px);
+        transition: max-height 220ms ease, padding 220ms ease, opacity 180ms ease, transform 180ms ease;
+    }
+
+    .site-nav a {
+        padding: 12px 4px;
+        border-bottom: 1px solid var(--line);
+        font-size: 0.72rem;
+        text-align: center;
+    }
+
+    .site-nav a:last-child {
+        border-bottom: 0;
+    }
+
+    .menu-toggle:checked ~ .site-nav {
+        max-height: 360px;
+        padding: 10px 16px;
+        border-color: var(--line);
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .menu-toggle:checked + .menu-button span:first-child {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle:checked + .menu-button span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle:checked + .menu-button span:last-child {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    table {
+        font-size: 0.78rem;
+    }
+
+    th,
+    td {
+        padding: 10px 5px;
+    }
+
+    fieldset {
+        padding: 16px 10px;
+    }
+
+    form table,
+    form tbody,
+    form tr,
+    form td {
+        display: block;
+    }
+
+    form td:first-child {
+        padding-bottom: 2px;
+    }
+}
